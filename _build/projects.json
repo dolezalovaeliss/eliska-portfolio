@@ -210,6 +210,92 @@
   "cover_video": null
  },
  {
+  "href": "project-loreal.html",
+  "tags": [
+   "motion"
+  ],
+  "title": "Reflections of Beauty",
+  "client": "L’Oréal",
+  "lead": "Event visuals for L’Oréal OneHUB in Prague, one day with two moods: a conference by day and a party at night. A single liquid-chrome orb carries all of it. By day it is Power of Beauty in cool blue light, at night Reflections of Beauty in warm red.",
+  "more": [
+   "The orb runs through the invitations, looping animations for TVs and LED screens in every format the venue needed, a 6.4-metre welcome wall, the Beauty Tech wall and the pocket mirrors guests take home."
+  ],
+  "meta": [
+   [
+    "Client",
+    "L’Oréal"
+   ],
+   [
+    "Role",
+    "Visual & motion designer"
+   ],
+   [
+    "Year",
+    "2026"
+   ]
+  ],
+  "outputs": [
+   "Key visual",
+   "Motion design",
+   "LED & TV loops",
+   "Invitations",
+   "Print"
+  ],
+  "slides": [
+   {
+    "type": "video",
+    "src": "images/projects/loreal/orb-logo.mp4",
+    "poster": "images/projects/loreal/orb-logo.jpg",
+    "alt": "Key visual, animated: the liquid-chrome orb in the centre with the L’Oréal logo"
+   }
+  ],
+  "gallery": [
+   {
+    "type": "video",
+    "src": "images/projects/loreal/main-visual.mp4",
+    "poster": "images/projects/loreal/main-visual.jpg",
+    "alt": "Invitation, animated: You are invited, Reflections of Beauty, 1 December 2026, Prague Congress Centre, conference 9:00, party 18:30, with the chrome orb and the L’Oréal logo"
+   },
+   {
+    "type": "video",
+    "src": "images/projects/loreal/day-night.mp4",
+    "poster": "images/projects/loreal/day-night.jpg",
+    "alt": "Looping animation: the chrome orb appears with the L’Oréal logo and Power of Beauty in blue daylight, then again with Reflections of Beauty in red night light",
+    "row": true
+   },
+   {
+    "type": "video",
+    "src": "images/projects/loreal/led-day.mp4",
+    "poster": "images/projects/loreal/led-day.jpg",
+    "alt": "Wide LED loop by day: L’Oréal, Power of Beauty and the orb in cool blue light"
+   },
+   {
+    "type": "video",
+    "src": "images/projects/loreal/led-night.mp4",
+    "poster": "images/projects/loreal/led-night.jpg",
+    "alt": "Wide LED loop at night: L’Oréal, Reflections of Beauty and the orb in warm red light"
+   },
+   {
+    "type": "img",
+    "src": "images/projects/loreal/welcome-wall.jpg",
+    "alt": "Welcome wall, 6.4 metres wide: the chrome orb and the L’Oréal logo on liquid metal"
+   },
+   {
+    "type": "img",
+    "src": "images/projects/loreal/beauty-tech-wall.jpg",
+    "alt": "Beauty Tech wall with three stations: Lancôme, Yves Saint Laurent and L’Oréal Paris"
+   },
+   {
+    "type": "img",
+    "src": "images/projects/loreal/mirror-back.jpg",
+    "alt": "Back of the pocket mirror: Power of Beauty around the orb"
+   }
+  ],
+  "cover": "images/projects/loreal/orb-logo.jpg",
+  "cover_video": "images/projects/loreal/orb-logo.mp4",
+  "fit": "contain"
+ },
+ {
   "href": "project-cybertrends-ooh.html",
   "tags": [
    "motion"

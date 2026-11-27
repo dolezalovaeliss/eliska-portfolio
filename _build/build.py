@@ -6,7 +6,7 @@ from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 P = json.loads((ROOT / '_build' / 'projects.json').read_text())
-V = '20261111h'
+V = '20261127a'
 CUR = ' aria-current="page"'
 LAZY = ' loading="lazy"'
 EMAIL = 'hello@elisdolezalova.cz'
@@ -402,7 +402,7 @@ def entry(p, n, cat):
         if cat == 'product':
             img = f'<a class="entry-img entry-img--shot" href="{href}" tabindex="-1" aria-hidden="true"><img src="{p["cover"]}" alt="" loading="lazy" /></a>'
         elif p.get('cover_video'):
-            img = f'<a class="entry-img" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><video src="{p["cover_video"]}" poster="{p["cover"]}" autoplay muted loop playsinline preload="metadata"></video></a>'
+            img = f'<a class="entry-img{" is-contain" if p.get("fit") == "contain" else ""}" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><video src="{p["cover_video"]}" poster="{p["cover"]}" autoplay muted loop playsinline preload="metadata"></video></a>'
         else:
             img = f'<a class="entry-img{" is-contain" if p.get("fit") == "contain" else ""}" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><img src="{p["cover"]}" alt="" loading="lazy" /></a>'
     btn = '' if cat == 'product' else f'<a class="btn-details" href="{href}" aria-label="{title} details">Details {icon("arrow-up-right", 20)}</a>'
