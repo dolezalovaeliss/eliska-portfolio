@@ -216,7 +216,7 @@
   ],
   "title": "Reflections of Beauty",
   "client": "L’Oréal",
-  "lead": "Event visuals for L’Oréal OneHUB in Prague, one day with two moods: a conference by day and a party at night. A single liquid-chrome orb carries all of it. By day it is Power of Beauty in cool blue light, at night Reflections of Beauty in warm red.",
+  "lead": "Event visuals for L’Oréal in Prague, one day with two moods: a conference by day and a party at night. A single liquid-chrome orb carries all of it. By day it is Power of Beauty in cool blue light, at night Reflections of Beauty in warm red.",
   "more": [
    "The orb runs through the invitations, looping animations for TVs and LED screens in every format the venue needed, a 6.4-metre welcome wall, the Beauty Tech wall and the pocket mirrors guests take home."
   ],
@@ -242,6 +242,12 @@
    "Print"
   ],
   "slides": [
+   {
+    "type": "video",
+    "src": "images/projects/loreal/hall-loop.mp4",
+    "poster": "images/projects/loreal/hall-loop.jpg",
+    "alt": "Hall screen loop: L’Oréal and Power of Beauty beside the liquid-chrome orb in cool blue light"
+   },
    {
     "type": "video",
     "src": "images/projects/loreal/orb-logo.mp4",
