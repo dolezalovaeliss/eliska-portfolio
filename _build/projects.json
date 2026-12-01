@@ -299,6 +299,7 @@
   ],
   "cover": "images/projects/loreal/orb-logo.jpg",
   "cover_video": "images/projects/loreal/orb-logo.mp4",
+  "list_fit": "cover",
   "fit": "contain"
  },
  {

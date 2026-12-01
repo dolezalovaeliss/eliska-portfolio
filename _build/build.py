@@ -402,9 +402,9 @@ def entry(p, n, cat):
         if cat == 'product':
             img = f'<a class="entry-img entry-img--shot" href="{href}" tabindex="-1" aria-hidden="true"><img src="{p["cover"]}" alt="" loading="lazy" /></a>'
         elif p.get('cover_video'):
-            img = f'<a class="entry-img{" is-contain" if p.get("fit") == "contain" else ""}" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><video src="{p["cover_video"]}" poster="{p["cover"]}" autoplay muted loop playsinline preload="metadata"></video></a>'
+            img = f'<a class="entry-img{" is-contain" if p.get("list_fit", p.get("fit")) == "contain" else ""}" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><video src="{p["cover_video"]}" poster="{p["cover"]}" autoplay muted loop playsinline preload="metadata"></video></a>'
         else:
-            img = f'<a class="entry-img{" is-contain" if p.get("fit") == "contain" else ""}" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><img src="{p["cover"]}" alt="" loading="lazy" /></a>'
+            img = f'<a class="entry-img{" is-contain" if p.get("list_fit", p.get("fit")) == "contain" else ""}" style="--fill: {edge_fill(p["cover"])}" href="{href}" tabindex="-1" aria-hidden="true"><img src="{p["cover"]}" alt="" loading="lazy" /></a>'
     btn = '' if cat == 'product' else f'<a class="btn-details" href="{href}" aria-label="{title} details">Details {icon("arrow-up-right", 20)}</a>'
     return f'''      <article class="entry">
         {img}
@@ -455,7 +455,7 @@ for t, c, img, d in PRODUCT:
     groups['product'].append(tile(f'work-product.html#{img}', f'images/projects/product/{img}.png', t, 'Product design'))
 for p in P:
     k = primary(p)
-    groups[k].append(tile(p['href'], p['cover'], p['title'], CAT[k][1], p.get('cover_video'), p.get('fit') == 'contain'))
+    groups[k].append(tile(p['href'], p['cover'], p['title'], CAT[k][1], p.get('cover_video'), p.get('list_fit', p.get('fit')) == 'contain'))
 # interleave categories so the wall mixes products, websites, brand and visual work
 tiles, order = [], ['web', 'product', 'motion', 'brand']
 while any(groups[k] for k in order):
